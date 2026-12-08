@@ -8,8 +8,9 @@ I build practical AI systems, from retrieval-augmented generation (RAG) pipeline
 
 | Project | What it is | Stack |
 | :--- | :--- | :--- |
-| **[m1_multimodal_rag](https://github.com/froilan-sia/m1_multimodal_rag)**. | Privacy-first multimodal RAG running locally on Apple Silicon, along with the code and samples from the Medium ***Multimodal RAG on Apple Silicon (M1) Series***.| Python |
 | **[finance-ontology-rag](https://github.com/froilan-sia/finance-ontology-rag)**. | An ontology for structuring financial documents for semantic retrieval and GraphRAG pipelines, along with the code and samples from the Medium ***Finance Ontology RAG series***. | Python |
+| **[m1_multimodal_rag](https://github.com/froilan-sia/m1_multimodal_rag)**. | Privacy-first multimodal RAG running locally on Apple Silicon, along with the code and samples from the Medium ***Multimodal RAG on Apple Silicon (M1) Series***.| Python |
+| **[local-enterprise-data-lab](https://github.com/froilan-sia/local-enterprise-data-lab)**. | The companion codebase for the Medium  ***Local Enterprise Data Lab Series***. | Python, Debezium, Kafka, Oracle and OceanBaseDB |
 | **[awshackathon2025](https://github.com/froilan-sia/awshackaton2025)** | Hackathon project focused on AWS-native migration design. | Python, TypeScript |
 | **[alchemists-chimera](https://github.com/froilan-sia/alchemists-chimera)** | [Devpost](https://devpost.com/software/chimerarag-hybrid-graph-vector) hackathon entry for Kiroween2026.   | Python, RDF, ChromaDB, Streamlit, Ollama |
 
