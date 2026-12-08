@@ -8,12 +8,11 @@ I build practical AI systems, from retrieval-augmented generation (RAG) pipeline
 
 | Project | What it is | Stack |
 | :--- | :--- | :--- |
-| **[llm-model-test](https://github.com/froilan-sia/llm-model-test)** | Python examples for testing OpenAI-compatible APIs, including chat completions, streaming, and multimodal chart analysis. (Code is private) | Python |
-| **[m1_multimodal_rag](https://github.com/froilan-sia/m1_multimodal_rag)** | Privacy-first multimodal RAG running locally on Apple Silicon, along with the code and samples from the Medium **Multimodal RAG on Apple Silicon (M1) Series**| Python |
-| **[finance-ontology-rag](https://github.com/froilan-sia/finance-ontology-rag)** | An ontology for structuring financial documents for semantic retrieval and GraphRAG pipelines, along with the code and samples from the Medium **Finance Ontology RAG series** | Python |
-| **[kids-chinese-flashcards](https://github.com/froilan-sia/kids-chinese-flashcards-showcase)** | A native iOS flashcard app for kids, featuring on-device text-to-speech and a 3-way flip mechanic. *(Code is private)* | Flutter, Dart |
-| **[awshackaton2025](https://github.com/froilan-sia/awshackaton2025)** | Hackathon project focused on AWS-native migration design. | Python, TypeScript |
+| **[m1_multimodal_rag](https://github.com/froilan-sia/m1_multimodal_rag)**. | Privacy-first multimodal RAG running locally on Apple Silicon, along with the code and samples from the Medium ***Multimodal RAG on Apple Silicon (M1) Series***.| Python |
+| **[finance-ontology-rag](https://github.com/froilan-sia/finance-ontology-rag)**. | An ontology for structuring financial documents for semantic retrieval and GraphRAG pipelines, along with the code and samples from the Medium ***Finance Ontology RAG series***. | Python |
+| **[awshackathon2025](https://github.com/froilan-sia/awshackaton2025)** | Hackathon project focused on AWS-native migration design. | Python, TypeScript |
 | **[alchemists-chimera](https://github.com/froilan-sia/alchemists-chimera)** | [Devpost](https://devpost.com/software/chimerarag-hybrid-graph-vector) hackathon entry for Kiroween2026.   | Python, RDF, ChromaDB, Streamlit, Ollama |
+
 
 ---
 
@@ -42,7 +41,7 @@ I write about AI, RAG architectures, data engineering, and cloud best practices 
 4. [Real‑Time CDC with Debezium, Kafka, Oracle and OceanBaseDB](https://medium.com/@froilan.sia/setting-up-a-local-enterprise-data-lab-on-macos-part-4-39b491424966?source=friends_link&sk=ad282036a996b0ec95a3b9dc1b0fcd10)
 5. [Running Full Data Migration, Streaming Real-Time CDC Updates, and Verifying Data Integrity](https://medium.com/@froilan.sia/setting-up-a-local-enterprise-data-lab-on-macos-part-5-f8880e4f85d9?source=friends_link&sk=89dac57633fafc198b004079cb0e285f)
 
-### Data Management
+#### Data Management
 1. [Understanding the DAMA-DMBOK2 Revised Edition (2024): A Complete CDMP Study Guide](https://medium.com/@froilan.sia/dama-dmbok2-revised-edition-2024-complete-cdmp-study-guide-b6c26a64e88d?source=friends_link&sk=2e8a66767f9b053195ba27b2c4cc0fda)
    
 👉 **[Read more on Medium](https://medium.com/@froilan.sia)**
