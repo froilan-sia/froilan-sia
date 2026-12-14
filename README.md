@@ -8,7 +8,7 @@ I build practical AI systems, from retrieval-augmented generation (RAG) pipeline
 
 | Project | What it is | Stack |
 | :--- | :--- | :--- |
-| **[hk-wealth-lakehouse-dab](https://github.com)** | End-to-end Hong Kong institutional wealth Lakehouse reference architecture built with Databricks Asset Bundles (DABs), Lakeflow Declarative Pipelines (DLT), Unity Catalog PII masking, Liquid Clustering, GitHub Actions CI/CD, and Databricks Apps. | Databricks, PySpark, Delta Lake, Unity Catalog, Streamlit |
+| **[hk-wealth-lakehouse-dab](https://github.com/froilan-sia/hk-wealth-lakehouse-dab)** | End-to-end Hong Kong institutional wealth Lakehouse reference architecture built with Databricks Asset Bundles (DABs), Lakeflow Declarative Pipelines (DLT), Unity Catalog PII masking, Liquid Clustering, GitHub Actions CI/CD, and Databricks Apps. | Databricks, PySpark, Delta Lake, Unity Catalog, Streamlit |
 | **[finance-ontology-rag](https://github.com/froilan-sia/finance-ontology-rag)**. | An ontology for structuring financial documents for semantic retrieval and GraphRAG pipelines, along with the code and samples from the Medium ***Finance Ontology RAG series***. | Python |
 | **[m1_multimodal_rag](https://github.com/froilan-sia/m1_multimodal_rag)**. | Privacy-first multimodal RAG running locally on Apple Silicon, along with the code and samples from the Medium ***Multimodal RAG on Apple Silicon (M1) Series***.| Python |
 | **[local-enterprise-data-lab](https://github.com/froilan-sia/local-enterprise-data-lab)**. | The companion codebase for the Medium  ***Local Enterprise Data Lab Series***. | Python, Debezium, Kafka, Oracle and OceanBaseDB |
